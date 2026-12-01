@@ -49,6 +49,11 @@ This is hardware and more dramatic. We have a massive advantage in software beca
 * [IFT 4](https://www.youtube.com/watch?v=j2BdNDTlWbo)
 * [IFT 5](https://www.youtube.com/watch?v=hI9HQfCAw64)
 
+### Evoluation
+<img src="images/raptor.png" width ="500" />
+
+The Raptor engine has been "refactored", it has a simpler design as lessons have been learned.
+
 ### For those that are generally interested
 [Here is a good introductory video](https://youtu.be/a_mhjccA5iQ?si=8i1bZmBWB5114nut)
 
